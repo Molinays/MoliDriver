@@ -44,7 +44,11 @@ Se più fonti hanno un driver per lo stesso dispositivo, ne propone uno solo. BI
 
 **La marca conta.** Lo stesso componente può avere driver personalizzati per i PC di altre marche. Per i componenti interni MoliDriver accetta solo driver di chi ha fatto il chip, della marca del tuo PC o di Microsoft.
 
-Per i driver AMD scarichi tu il file dalla pagina che si apre: MoliDriver lo riconosce e avvia l'installazione.
+**Fa tutto da solo.** La prima volta ti chiede di accettare le licenze dei produttori, in un'unica finestra. Poi scarica e installa senza altre domande. Resta una finestra da completare solo in pochi casi:
+
+- il Bluetooth Intel, se non c'è una versione nel catalogo Microsoft: l'installazione silenziosa riavvierebbe il PC da sola
+- le Radeon su Windows 10 e quelle precedenti alla serie RX 5000
+- Armoury Crate
 
 ## Portatili
 
@@ -54,7 +58,7 @@ Per i driver AMD scarichi tu il file dalla pagina che si apre: MoliDriver lo ric
 
 - **Touchpad.** Trova i driver ELAN, Synaptics e ASUS. Se Windows usa il touchpad come un mouse, senza scorrimento con due dita, propone quello del produttore
 - **Tasti Fn e luce della tastiera.** Riconosce i dispositivi di ASUS, HP, Lenovo, Dell, Acer e MSI, anche quando Windows li chiama "sconosciuti"
-- **Colori della tastiera.** Li gestisce l'app della marca. MoliDriver ti porta a quella giusta: Armoury Crate, OMEN Gaming Hub o Lenovo Vantage
+- **Colori della tastiera.** Li gestisce l'app della marca. MoliDriver installa quella giusta: OMEN Gaming Hub e Lenovo Vantage dal Microsoft Store, Armoury Crate dal sito ASUS
 - **ASUS fino al 2019.** Installa ATK Package per i tasti Fn e Smart Gesture per i gesti del touchpad
 - **Acer e MSI.** I driver arrivano dal catalogo Microsoft, più un collegamento alla pagina ufficiale
 
