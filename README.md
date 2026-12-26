@@ -32,7 +32,7 @@ Se compare **"PC protetto da Windows"**, premi **Ulteriori informazioni**, poi *
 3. Premi **Installa selezionati**. Prima viene creato un punto di ripristino.
 4. Alla fine leggi il riepilogo e, se serve, riavvia.
 
-La prima ricerca può durare diversi minuti: Microsoft limita le richieste ravvicinate e MoliDriver aspetta quando glielo chiede. Puoi premere **Mostra i risultati** in qualsiasi momento.
+La prima ricerca di solito dura meno di un minuto, sui PC con molti componenti anche di più: Microsoft limita le richieste ravvicinate e MoliDriver aspetta quando glielo chiede. Puoi premere **Mostra i risultati** in qualsiasi momento.
 
 ## Dove cerca
 
@@ -41,6 +41,8 @@ La prima ricerca può durare diversi minuti: Microsoft limita le richieste ravvi
 - **Produttori di PC e schede madri:** ASUS, Dell, HP, Lenovo, per il modello esatto
 
 Se più fonti hanno un driver per lo stesso dispositivo, ne propone uno solo. BIOS e firmware sono esclusi.
+
+**Anche ciò che è scollegato.** Controlla i dispositivi USB usati su questo PC nell'ultimo anno, come una chiavetta Wi-Fi o Bluetooth. Il driver nuovo viene preparato, e Windows lo valuta quando li ricolleghi.
 
 **La marca conta.** Lo stesso componente può avere driver personalizzati per i PC di altre marche. Per i componenti interni MoliDriver accetta solo driver di chi ha fatto il chip, della marca del tuo PC o di Microsoft.
 
